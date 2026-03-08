@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DPT Clinic | Restoring Movement, Improving Lives</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .bg-medical { background-color: #f0f7ff; }
+        .text-dpt-blue { color: #2c5282; }
+        .bg-dpt-green { background-color: #48bb78; }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-medical text-gray-800">
+
+    <nav class="fixed w-full z-50 glass-nav border-b border-blue-100" x-data="{ open: false }">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold text-dpt-blue tracking-tight">DPT<span class="text-green-500">CLINIC</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="#" class="hover:text-blue-600 transition">Home</a>
+                    <a href="#about" class="hover:text-blue-600 transition">About</a>
+                    <a href="#services" class="hover:text-blue-600 transition">Services</a>
+                    <a href="#blog" class="hover:text-blue-600 transition">Health Tips</a>
+                </div>
+                <div class="hidden md:block">
+                    <a href="#book" class="bg-dpt-green text-white px-6 py-3 rounded-full font-semibold hover:bg-green-600 transition shadow-lg">Book Appointment</a>
+                </div>
+                <button @click="open = !open" class="md:hidden text-gray-600 focus:outline-none">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </div>
+        <div x-show="open" class="md:hidden bg-white border-b border-gray-200 px-4 py-4 space-y-2">
+            <a href="#" class="block py-2 text-gray-700">Home</a>
+            <a href="#about" class="block py-2 text-gray-700">About</a>
+            <a href="#services" class="block py-2 text-gray-700">Services</a>
+            <a href="#book" class="block py-2 text-green-600 font-bold">Book Now</a>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-20 px-4 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <span class="text-blue-600 font-bold uppercase tracking-wider text-sm">Welcome to Excellence</span>
+                <h1 class="text-5xl lg:text-6xl font-extrabold text-dpt-blue leading-tight mt-4">
+                    Doctor of Physical Therapy – <br><span class="text-green-500">Restoring Movement,</span> Improving Lives.
+                </h1>
+                <p class="mt-6 text-lg text-gray-600 max-w-lg">
+                    Personalized, evidence-based rehabilitation and performance care. We don't just treat symptoms; we treat people.
+                </p>
+                <div class="mt-10 flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#book" class="bg-dpt-blue text-white text-center px-8 py-4 rounded-xl font-bold shadow-xl hover:bg-blue-800 transition transform hover:-translate-y-1">Book Appointment</a>
+                    <a href="#services" class="bg-white text-dpt-blue text-center px-8 py-4 rounded-xl font-bold border border-blue-100 hover:bg-blue-50 transition">Learn More</a>
+                </div>
+            </div>
+            <div class="relative" data-aos="fade-left">
+                <div class="absolute -top-10 -right-10 w-64 h-64 bg-green-100 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob"></div>
+                <div class="absolute -bottom-10 -left-10 w-64 h-64 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-2000"></div>
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=1000" alt="Physical Therapy Session" class="relative rounded-3xl shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div data-aos="zoom-in">
+                <p class="text-4xl font-bold text-dpt-blue">1,00+</p>
+                <p class="text-gray-500 mt-2">Patients Treated</p>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="100">
+                <p class="text-4xl font-bold text-green-500">98%</p>
+                <p class="text-gray-500 mt-2">Success Rate</p>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="200">
+                <p class="text-4xl font-bold text-dpt-blue">5+</p>
+                <p class="text-gray-500 mt-2">Years Experience</p>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="300">
+                <p class="text-4xl font-bold text-green-500">24/7</p>
+                <p class="text-gray-500 mt-2">Patient Portal Access</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 px-4">
+        <div class="max-w-7xl mx-auto text-center mb-16">
+            <h2 class="text-4xl font-bold text-dpt-blue">Specialized Rehabilitation</h2>
+            <p class="text-gray-600 mt-4">Advanced clinical techniques for every stage of your journey.</p>
+        </div>
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition transform hover:-translate-y-2 border border-gray-100" data-aos="fade-up">
+                <div class="w-14 h-14 bg-blue-50 rounded-lg flex items-center justify-center mb-6">
+                    <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Orthopedic PT</h3>
+                <p class="text-gray-600">Specialized treatment for joints, bones, and muscle recovery through manual therapy.</p>
+            </div>
+            
+            <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition transform hover:-translate-y-2 border border-gray-100" data-aos="fade-up" data-aos-delay="100">
+                <div class="w-14 h-14 bg-green-50 rounded-lg flex items-center justify-center mb-6">
+                    <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Sports Rehabilitation</h3>
+                <p class="text-gray-600">Get back on the field faster with elite-level injury prevention and recovery programs.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition transform hover:-translate-y-2 border border-gray-100" data-aos="fade-up" data-aos-delay="200">
+                <div class="w-14 h-14 bg-blue-50 rounded-lg flex items-center justify-center mb-6">
+                    <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Post-Surgery Care</h3>
+                <p class="text-gray-600">Evidence-based protocols to maximize surgical outcomes and restore function.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="book" class="bg-dpt-blue py-20 px-4">
+        <div class="max-w-4xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+            <div class="p-12 md:w-1/2 bg-green-500 text-white">
+                <h2 class="text-3xl font-bold mb-6">Start Your Recovery Today</h2>
+                <p class="mb-8 opacity-90">Schedule a consultation with our doctorate-level therapists. We offer both in-person and telehealth options.</p>
+                <ul class="space-y-4 font-medium">
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> HIPAA Compliant Data</li>
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Instant Confirmation</li>
+                </ul>
+            </div>
+           <div class="p-12 md:w-1/2">
+    
+    <div class="bg-white rounded-2xl shadow-lg p-8 transition transform hover:scale-105 hover:shadow-2xl duration-300">
+        
+        <!-- Doctor Name -->
+        <h2 class="text-3xl font-bold text-gray-800 mb-4 hover:text-blue-600 transition">
+            Dr. Alishba Mariyam
+        </h2>
+
+        <!-- Description -->
+        <p class="text-gray-600 text-lg leading-relaxed mb-6">
+            Dr. Alishba Mariyam is a dedicated Doctor of Physical Therapy committed to helping
+            patients recover, improve mobility, and live pain-free lives. Using modern rehabilitation
+            techniques and personalized treatment plans, she ensures every patient receives the
+            highest quality care and support.
+        </p>
+
+        <!-- Contact Info -->
+        <div class="space-y-4">
+
+            <!-- Phone -->
+            <div class="flex items-center space-x-3 group">
+                <div class="bg-blue-100 text-blue-600 p-3 rounded-full group-hover:bg-blue-600 group-hover:text-white transition">
+                    📞
+                </div>
+                <span class="text-lg text-gray-700 font-medium group-hover:text-blue-600 transition">
+                    03136131970
+                </span>
+            </div>
+
+            <!-- Address -->
+            <div class="flex items-center space-x-3 group">
+                <div class="bg-green-100 text-green-600 p-3 rounded-full group-hover:bg-green-600 group-hover:text-white transition">
+                    📍
+                </div>
+                <span class="text-lg text-gray-700 font-medium group-hover:text-green-600 transition">
+                    Rahim Yar Khan City
+                </span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-50 py-12 px-4 border-t border-gray-200 text-center">
+        <p class="text-gray-500">© 2026 DPT Clinic. All Rights Reserved.Built with care for your health Developed by 𝒜𝒶𝒹𝒾✨.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>
